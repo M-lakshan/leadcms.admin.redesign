@@ -1,4 +1,4 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+This repo dedecated to the redesign of the [LeadCMS](https://github.com/LeadCMS). It's a [Next.js](https://nextjs.org) project, initialized using [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app) boilerplate.
 
 ## Getting Started
 
